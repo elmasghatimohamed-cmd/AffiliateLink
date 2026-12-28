@@ -83,7 +83,7 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.POST, "/api/auth/login").permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/auth/refresh").permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/auth/logout").permitAll()
-                        .requestMatchers(HttpMethod.POST, "/api/test").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/api/test").permitAll()
                         .requestMatchers(HttpMethod.GET, "/r/*").permitAll()
                         .requestMatchers(HttpMethod.GET,
                                 "/actuator/health",
