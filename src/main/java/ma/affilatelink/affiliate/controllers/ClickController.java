@@ -30,4 +30,9 @@ class ClickController {
 
         return ResponseEntity.status(HttpStatus.FOUND).location(target).build();
     }
+
+    @GetMapping("/test")
+    public String test(){
+        return "Deploiment avec succes";
+    }
 }
